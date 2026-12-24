@@ -244,17 +244,12 @@ section.block { padding: 96px 0; border-bottom: 1px solid var(--rule); }
 .chips { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; }
 .chips li { border: 1px solid var(--rule); background: var(--surface); padding: 8px 14px; font-size: 15px; }
 
-/* Contact */
-.contact { background: var(--charcoal); color: var(--on-dark); padding: 104px 0; }
-.contact h2 { font-family: var(--display); font-weight: 400; font-size: clamp(36px, 6vw, 64px); line-height: 1.05; max-width: 14em; }
-.contact p { color: var(--on-dark-dim); margin-top: 18px; max-width: 34em; }
-.contact-mail { display: inline-block; margin-top: 36px; font-family: var(--display); font-size: clamp(22px, 4vw, 36px); color: #D9C29A; text-decoration: none; border-bottom: 1px solid rgba(217,194,154,.4);  }
-.contact-mail:hover { border-bottom-color: #D9C29A; }
+/* Footer */
 footer { background: var(--charcoal); color: var(--on-dark-dim); font-size: 13px; padding: 24px 0 32px; border-top: 1px solid rgba(255,255,255,.08); }
 
 @media print {
   .bar, .hero-cta { display: none; }
-  .hero, .contact, footer { background: none; color: #000; }
+  .hero, footer { background: none; color: #000; }
 }
 
 /* Motion */
@@ -265,8 +260,6 @@ footer { background: var(--charcoal); color: var(--on-dark-dim); font-size: 13px
 .bar nav a.is-active { color: var(--on-dark); }
 .btn-cv, .btn { transition: background-color .3s, color .3s, transform .3s, box-shadow .3s; }
 .btn-solid:hover { transform: translateY(-2px); box-shadow: 0 10px 24px -10px rgba(217,194,154,.55); }
-.contact-mail { background: linear-gradient(#D9C29A, #D9C29A) 0 100% / 0 1px no-repeat; border-bottom-color: rgba(217,194,154,.25); transition: background-size .5s ease; }
-.contact-mail:hover { background-size: 100% 1px; }
 .chips li { transition: border-color .3s, transform .3s; }
 .chips li:hover { border-color: var(--brass); transform: translateY(-2px); }
 
@@ -321,7 +314,6 @@ footer { background: var(--charcoal); color: var(--on-dark-dim); font-size: 13px
     <nav aria-label="Sections">
       <a href="#experience">Experience</a>
       <a href="#credentials">Credentials</a>
-      <a href="#contact">Contact</a>
     </nav>
     <a class="btn-cv" href="https://www.linkedin.com/in/nitrowong/" target="_blank" rel="noopener">Request CV</a>
   </div>
@@ -500,14 +492,7 @@ footer { background: var(--charcoal); color: var(--on-dark-dim); font-size: 13px
   </section>
 </main>
 
-<section class="contact" id="contact">
-  <div class="wrap">
-    <h2>Let's talk.</h2>
-    <p>For senior roles and partnerships, please message me on LinkedIn. My CV is available on request.</p>
-    <a class="contact-mail" href="https://www.linkedin.com/in/nitrowong/" target="_blank" rel="noopener">Message me on LinkedIn</a>
-  </div>
-</section>
-<footer><div class="wrap">© 2026 Nitro Wong · Taipei · <a href="/press/">Press</a></div></footer>
+<footer><div class="wrap">© 2026 Nitro Wong · Taipei · <a href="https://www.linkedin.com/in/nitrowong/" target="_blank" rel="noopener">LinkedIn</a> · <a href="/press/">Press</a></div></footer>
 
 <script>
 (function () {
@@ -526,7 +511,7 @@ footer { background: var(--charcoal); color: var(--on-dark-dim); font-size: 13px
 
   // Stagger siblings; each group reveals as it scrolls into view
   var groups = ['.tally-cell', '.tally-note', '.block-label h2', '.summary p', '.employer-head', '.employer .place',
-    '.role h4', '.role li', '.ladder li', '.sub', '.items li', '.chips li', '.contact h2', '.contact p', '.contact-mail'];
+    '.role h4', '.role li', '.ladder li', '.sub', '.items li', '.chips li'];
   var targets = [];
   groups.forEach(function (sel) {
     document.querySelectorAll(sel).forEach(function (el) {
