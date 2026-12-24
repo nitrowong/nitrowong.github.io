@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <script>document.documentElement.className = 'js';</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nitro Wong | Vice President, Goodlins Hospitality Group</title>
-<meta name="description" content="Nitro Wong, Vice President of Goodlins Hospitality Group in Taipei. In luxury hotels and fine dining since 1998, formerly with Mandarin Oriental and Four Seasons.">
+<title>Nitro Wong 黃榮祥 | Vice President, Goodlins Hospitality Group</title>
+<meta name="description" content="Nitro Wong (黃榮祥), Vice President of Goodlins Hospitality Group in Taipei. In luxury hotels and fine dining since 1998, formerly with Mandarin Oriental and Four Seasons.">
 <link rel="canonical" href="https://nitrowong.github.io/">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Nitro Wong">
+<meta property="og:title" content="Nitro Wong 黃榮祥">
 <meta property="og:description" content="Vice President, Goodlins Hospitality Group, Taipei. Formerly Mandarin Oriental and Four Seasons.">
 <meta property="og:url" content="https://nitrowong.github.io/">
 <meta property="og:image" content="https://nitrowong.github.io/og.jpg?v=2">
@@ -29,8 +29,12 @@
     "@type": "Person",
     "@id": "https://nitrowong.github.io/#person",
     "name": "Nitro Wong",
+    "alternateName": [
+      "黃榮祥",
+      "Nitro Wong 黃榮祥"
+    ],
     "jobTitle": "Vice President",
-    "description": "Nitro Wong, Vice President of Goodlins Hospitality Group in Taipei. In luxury hotels and fine dining since 1998, formerly with Mandarin Oriental and Four Seasons.",
+    "description": "Nitro Wong (黃榮祥), Vice President of Goodlins Hospitality Group in Taipei. In luxury hotels and fine dining since 1998, formerly with Mandarin Oriental and Four Seasons.",
     "worksFor": {
       "@type": "Organization",
       "name": "Goodlins Hospitality Group"
@@ -152,6 +156,29 @@ a { color: inherit; }
   .hero-lead { font-size: 17px; }
 }
 
+/* Portfolio: star tally */
+.tally { background: var(--surface); border-bottom: 1px solid var(--rule); }
+.tally .wrap { padding-top: 56px; padding-bottom: 56px; }
+.tally-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 32px; }
+.tally-head h2 { font-family: var(--display); font-weight: 400; font-size: 30px; }
+.tally-head p { color: var(--stone); font-size: 15px; }
+.tally-row { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid var(--rule); }
+.tally-cell { padding: 22px 16px 4px 0; }
+.tally-cell + .tally-cell { padding-left: 20px; border-left: 1px solid var(--rule); }
+.stars { font-size: 22px; letter-spacing: .12em; color: var(--brass); height: 34px; display: flex; align-items: center; gap: 5px; }
+.stars svg { width: 24px; height: 24px; display: block; }
+.stars.word { font-family: var(--mono); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; }
+.tally-count { font-family: var(--display); font-size: 40px; line-height: 1.1; margin-top: 6px; }
+.tally-label { font-size: 14px; color: var(--stone); }
+.tally-name { font-size: 14px; color: var(--ink); margin-top: 4px; }
+.tally-note { margin-top: 28px; font-size: 15px; color: var(--stone); max-width: 52em; }
+.tally-note strong { color: var(--ink); font-weight: 600; }
+@media (max-width: 760px) {
+  .tally-row { grid-template-columns: 1fr 1fr; }
+  .tally-cell, .tally-cell + .tally-cell { padding: 18px 12px 14px 0; border-left: 0; border-bottom: 1px solid var(--rule); }
+  .tally-cell:nth-child(even) { padding-left: 16px; border-left: 1px solid var(--rule); }
+}
+
 /* Sections */
 section.block { padding: 96px 0; border-bottom: 1px solid var(--rule); }
 .block-grid { display: grid; grid-template-columns: 240px 1fr; gap: 48px; }
@@ -259,6 +286,7 @@ footer { background: var(--charcoal); color: var(--on-dark-dim); font-size: 13px
 </head>
 <body>
 <div class="progress" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><mask id="mstar-hole"><rect x="-13" y="-13" width="26" height="26" fill="#fff"/><circle r="2.6" fill="#000"/></mask><symbol id="mstar" viewBox="-12.5 -12.5 25 25"><g mask="url(#mstar-hole)"><ellipse cx="0" cy="-5.6" rx="4.5" ry="6.2" transform="rotate(0)"/><ellipse cx="0" cy="-5.6" rx="4.5" ry="6.2" transform="rotate(60)"/><ellipse cx="0" cy="-5.6" rx="4.5" ry="6.2" transform="rotate(120)"/><ellipse cx="0" cy="-5.6" rx="4.5" ry="6.2" transform="rotate(180)"/><ellipse cx="0" cy="-5.6" rx="4.5" ry="6.2" transform="rotate(240)"/><ellipse cx="0" cy="-5.6" rx="4.5" ry="6.2" transform="rotate(300)"/><circle r="6.4"/></g></symbol></defs></svg>
 
 <header class="bar">
   <div class="wrap">
@@ -274,7 +302,7 @@ footer { background: var(--charcoal); color: var(--on-dark-dim); font-size: 13px
   <section class="hero">
     <div class="wrap">
       <div class="hero-text">
-        <p class="eyebrow">Vice President · Goodlins Hospitality Group · Taipei</p>
+        <p class="eyebrow">黃榮祥 · Vice President · Goodlins Hospitality Group · Taipei</p>
         <h1><span class="line"><span>Nitro</span></span> <span class="line"><em>Wong</em></span></h1>
         <p class="hero-lead">Luxury hospitality and fine dining since 1998.</p>
         <div class="hero-cta">
@@ -284,11 +312,28 @@ footer { background: var(--charcoal); color: var(--on-dark-dim); font-size: 13px
     </div>
   </section>
 
+  <section class="tally" aria-labelledby="tally-title">
+    <div class="wrap">
+      <div class="tally-head">
+        <h2 id="tally-title">The portfolio</h2>
+        <p>Goodlins Hospitality Group · 6 restaurants · French, Taiwanese, Cantonese &amp; Sichuan</p>
+      </div>
+      <div class="tally-row">
+        <div class="tally-cell"><div class="stars" aria-hidden="true">✦✦✦</div><div class="tally-count">1</div><div class="tally-label">Three Michelin stars</div><div class="tally-name">Taïrroir</div></div>
+        <div class="tally-cell"><div class="stars" aria-hidden="true">✦✦</div><div class="tally-count">1</div><div class="tally-label">Two Michelin stars</div><div class="tally-name">A</div></div>
+        <div class="tally-cell"><div class="stars" aria-hidden="true">✦</div><div class="tally-count">1</div><div class="tally-label">One Michelin star</div><div class="tally-name">Chuan Ya</div></div>
+        <div class="tally-cell"><div class="stars word">Michelin Guide</div><div class="tally-count">2</div><div class="tally-label">Recommended</div><div class="tally-name">85TD · Chaud Doux</div></div>
+        <div class="tally-cell"><div class="stars word">By invitation</div><div class="tally-count">1</div><div class="tally-label">Private kitchen</div><div class="tally-name">Mansion 208</div></div>
+      </div>
+      <p class="tally-note">In both the 2025 and 2026 Michelin Guide editions the group earned <strong>three stars, two stars, one star and a Recommended listing</strong>.</p>
+    </div>
+  </section>
+
   <section class="block" id="about">
     <div class="wrap block-grid">
       <div class="block-label"><h2>Profile</h2></div>
       <div class="summary">
-        <p>I'm Vice President of Goodlins Hospitality Group in Taipei. I started in the kitchen, moved through bar and floor, and went on to manage restaurants at Four Seasons and Mandarin Oriental.</p>
+        <p>I'm Nitro Wong (黃榮祥), Vice President of Goodlins Hospitality Group in Taipei. I started in the kitchen, moved through bar and floor, and went on to manage restaurants at Four Seasons and Mandarin Oriental.</p>
       </div>
     </div>
   </section>
@@ -362,6 +407,16 @@ footer { background: var(--charcoal); color: var(--on-dark-dim); font-size: 13px
   var root = document.documentElement;
   requestAnimationFrame(function () { root.classList.add('loaded'); });
 
+  // Split each star glyph so they can land one at a time
+  document.querySelectorAll('.stars:not(.word)').forEach(function (el, i) {
+    var n = el.textContent.trim().length;
+    el.innerHTML = Array(n + 1).join('<span><svg viewBox="0 0 24 24" fill="currentColor"><use href="#mstar"/></svg></span>');
+    el.querySelectorAll('span').forEach(function (sp, j) {
+      sp.style.setProperty('--sd', (0.15 + j * 0.12) + 's');
+      sp.style.setProperty('--gd', (2 + i * 0.6 + j * 0.15) + 's');
+    });
+  });
+
   // Stagger siblings; each group reveals as it scrolls into view
   var groups = ['.tally-cell', '.tally-note', '.block-label h2', '.summary p', '.employer-head', '.employer .place',
     '.role h4', '.role li', '.ladder li', '.sub', '.items li', '.chips li'];
@@ -374,6 +429,7 @@ footer { background: var(--charcoal); color: var(--on-dark-dim); font-size: 13px
       targets.push(el);
     });
   });
+  targets.push(document.querySelector('.tally-row'));
 
   if (!('IntersectionObserver' in window)) { targets.forEach(function (t) { t.classList.add('in'); }); return; }
   var io = new IntersectionObserver(function (entries) {
